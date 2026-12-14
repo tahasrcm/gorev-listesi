@@ -2,6 +2,10 @@
 
 Web Geliştirme; JavaScript projesi. **React** ve **Tailwind CSS** ile geliştirilmiş, verileri tarayıcının **LocalStorage**'ında saklayan bir görev listesi uygulaması.
 
+🔗 **Canlı Demo (Netlify):** https://gorev-listesi-tahasrcm.netlify.app/
+
+📦 **GitHub:** https://github.com/tahasrcm/gorev-listesi
+
 ![Uygulama ekran görüntüsü](screenshots/uygulama.jpg)
 
 ## Özellikler
